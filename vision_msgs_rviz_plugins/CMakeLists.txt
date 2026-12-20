@@ -107,6 +107,7 @@ ament_export_dependencies(
   vision_msgs
   rviz_common
   rviz_rendering
+  rviz_default_plugins
 )
 
 install(
