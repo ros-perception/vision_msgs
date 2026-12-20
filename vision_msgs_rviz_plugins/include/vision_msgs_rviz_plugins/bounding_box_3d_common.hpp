@@ -22,6 +22,7 @@
 #include <vector>
 
 #include <rviz_common/display.hpp>
+#include <rviz_common/frame_manager_iface.hpp>
 #include <rviz_common/properties/bool_property.hpp>
 #include <rviz_common/properties/float_property.hpp>
 #include <rviz_default_plugins/displays/marker/marker_common.hpp>
