@@ -32,7 +32,7 @@ BoundingBox3DArrayDisplay::BoundingBox3DArrayDisplay()
   lifetime_property_ = new rviz_common::properties::IntProperty(
     "Lifetime", 0, "Bounding box 3D array lifetime", this, SLOT(updateLifetime()));
 
-    color = Qt::yellow;
+  color = Qt::yellow;
 }
 
 BoundingBox3DArrayDisplay::~BoundingBox3DArrayDisplay()
